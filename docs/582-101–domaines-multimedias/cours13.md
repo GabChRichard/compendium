@@ -1,72 +1,92 @@
-# Cours 13 – Production du mandat final
+# Cours 13 – ÉVALUATION : TRAVAIL SYNTHÈSE
+
+![](assets/c11/i%20know%20kung%20fu%20copy.png)
 
 ## Ordre du jour
 
-- Retour sur la sortie
-- Notions de gestion de projet
-- Intervenants selon l'étape de production
-- Atelier de production encadré
-- Rétroaction individuelle
+![](assets/c6/behold.png)
 
-## Retour sur la sortie
+- Retour sur la diffusion
+- Retour sur l'exposé
+- Marketing vs communication
+- Stratégies de promotion
+- Techniques de pitch
+- Retour sur un projet hybride : l'ARG
+- Présentation du travail synthèse
+- Travail en classe
 
-Discussion de groupe : qu'avez-vous observé? Qu'est-ce qui pourrait s'appliquer à votre mandat final?
+## Retour sur la diffusion
 
-## Notions de gestion de projet
+Je n'ai pas encore terminé les corrections (je sais...)
 
-La gestion de projet est la manière de gérer la conception et le développement d'un produit — un ensemble de connaissances et de techniques d'organisation du travail propres à la réalisation d'un produit précis.
+## Retour sur l'exposé
 
-Trois piliers structurent tout projet : **le temps, les ressources et la portée (scope)**.
+Les notes sont dispos. Ce que je retiens dans l'ensemble pour la présentation elle même : 
 
-### D'où ça vient?
+- Les présentations avec animations sur canvas ressortent très bien. 
+- Faites attention aux contrastes et aux superpositions.
+- Mettez du contraste entre vos titres et vos paragraphes (taille, fonte, typo, etc.).  
+- Attention à la taille du texte et aux agencements (remplissez l'espace, mais gardez de l'espace négatif) 
 
-L'organisation moderne du travail est marquée par des figures comme Taylor ou Ford, qui déconstruisaient un projet en petites tâches individuelles. Depuis le développement logiciel, des méthodologies comme **Agile** aident à distribuer les tâches tout en produisant rapidement un prototype — permettant de rester flexible et de s'adapter en cours de route.
+En ce qui concerne le contenu : 
 
-## Les intervenants selon l'étape de production
+- Gardez le tout détaillé, mais pas trop (on ne veut pas de paragraphe, mais une explication pour chaque titre).
+- Nommer toujours des exemples.
 
-### Idéation / recherche
+## Marketing vs communication
 
-Initiateur ou porteur de projet, chef de projet, directeur artistique, expert technique, consultants (UX, marketing).
+La **communication** concerne le message : la création de contenu, l'opinion du public, la relation avec les médias.
 
-### Préproduction
+Le **marketing** concerne la recherche du marché : comprendre le public cible, les stratégies de monétisation, de promotion et d'optimisation.
 
-Producteur, directeur artistique / UX / UI, scénariste, architecte technique, prototypeur, responsable logistique, ingénieur du son (si besoin), responsable des droits et licences.
+Une synergie apparaît lorsqu'on s'intéresse à la création et à la reconnaissance d'une marque ou d'un produit.
 
-### Production
+## La promotion
 
-Chefs de département, réalisateur, développeurs, animateurs, ingénieur du son, techniciens, intégrateur UI/UX.
+La promotion réunit les façons d'attirer un public à agir (généralement un achat ou, dans votre cas, une adhésion au projet).
 
-### Postproduction
+### Les stratégies de promotion
 
-Monteur, artiste effets spéciaux, coloriste, mixeur audio, testeurs QA, responsable diffusion et marketing.
+- **Le référencement** — optimiser la visibilité sur les moteurs de recherche
+- **La publicité** — payer pour diffuser un message à un endroit précis
+- **La promotion directe** — informer une clientèle déjà établie (ex. infolettre)
+- **La promotion par influence** — partenariat avec des acteurs ayant un auditoire pertinent
 
-## Analyse des besoins — rappel
+## Techniques de pitch
 
-Avant de produire, redéfinissez brièvement pour votre mandat final :
+Un pitch est une présentation courte et persuasive destinée à convaincre un public (ici, un panel-client) de la valeur de votre projet.
 
-- Le client et son contexte
-- La demande et les objectifs
-- Le public cible
-- Les besoins additionnels identifiés depuis le début du mandat
+- Aller droit au but : présenter le problème du client/utilisateur avant la solution
+- Raconter une histoire (storytelling) plutôt qu'énumérer des fonctionnalités
+- Terminer par un appel à l'action clair
 
-## Atelier — Production encadrée
+## Retour sur un projet hybride : l'ARG
 
-Temps de travail encadré sur votre mandat final. Selon votre domaine, vous serez accompagné individuellement :
+Un ARG (Alternate reality game) ou jeu de réalité alterné est un technique de storytelling qui mélange la fiction, la narration, les énigmes, et les espaces publiques. Ainsi, un ARG utilise des médias du monde réel (site web, chaînes ou comptes sur les réseaux socio-numérique) pour raconter une histoire évolutive et interactive. 
 
-- Web : structure et hébergement
-- Vidéo : captation et montage
-- Son : conception et mixage
-- Design/3D : identité visuelle
-- Jeu vidéo/interactif : boucle d'interaction
+### Quelques exemples 
 
-## Rétroaction individuelle
+- Nombreux appels à la police ou aux autorités
+- Le site de [InGen](https://www.ingen.locker/) pour la promotion de Jurassic World
+- Le site de [Harvey Dent](https://whysoseriousredux.com/dent/ibihd/home.htm) ou du [Joker](https://whysoseriousredux.com/investigations/ibihd2.htm) pour la promotion de The Dark Knight. 
 
-Rencontre courte avec l'enseignant pour valider votre avancement et ajuster votre plan de production avant la revue de mi-parcours (semaine prochaine).
+L'important c'est qu'il y ait toujours une part d'interactivité, même si l'interactivité elle-même est limité à communiquer/partager sur les réseaux socio-numériques (c'est comme ça que le Slender Man ou les Backrooms sont nés). 
 
-## Préparation pour la semaine prochaine
+### Si vous décidez de faire un ARG pour le travail synthèse
 
-Arrivez avec une version fonctionnelle (même incomplète) de votre mandat final — la semaine prochaine, vous ferez une revue de mi-parcours et une rétroaction croisée entre agences.
+En fonction du type d'ARG que vous voulez faire, je vous invite à choisir le modèle suivant : 
+
+- ARG Campagne Youtube : modèle audiovisuel
+- ARG Campagne web : modèle logiciel
+
+## Présentation du travail synthèse
+
+[Devis](./evaluation-synthese.md)
+
+## Travail en classe
 
 ## Merci et à la semaine prochaine!
 
 Commentaires ou questions?
+
+
