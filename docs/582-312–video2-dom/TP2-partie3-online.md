@@ -78,7 +78,9 @@ Cette version combine trois écrans sur un cyclorama, une télévision au sol, d
 
 - Le fichier drp
 
-- Le rendu final au format .mp4 codec H.264 à 30fps
+- Le rendu final
+  - Un rendu en format MP4, codec H.264, 30fps
+  - Un rendu en format Quicktime, codec MPEG, 30fps 
 
 ## Critères d'évaluation
 
