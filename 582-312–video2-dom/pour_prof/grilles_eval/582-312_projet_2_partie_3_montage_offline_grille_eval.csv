@@ -1,0 +1,33 @@
+"Pour bénéficier d’une expérience d’édition optimale, téléversez ce fichier .csv comme rubrique dans Microsoft Teams."
+
+"582 312 - Montage Online Installation","100"
+""
+""
+,"REMARQUABLE","","RÉUSSI","","MOYEN","","ÉCHOUÉ",
+"Rythme","Rythme maîtrisé et adapté au récit. Coupes justes, durée des plans pertinente.",10,"Rythme adéquat. Quelques longueurs ou coupes abruptes.",7.5,"Rythme inégal : longueurs fréquentes, plans trop longs ou coupes saccadées.",5,"Rythme non maîtrisé qui nuit gravement au visionnement.",2.5
+"10"
+"Trame sonore","Musique et ambiances bien choisies, de qualité professionelle et qui supportent bien le récit. Mixage équilibré et transitions sonores fluides.",5,"Trame sonore appropriée. Mixage généralement équilibré, quelques transitions abruptes.",4,"Choix sonores peu adaptés. La musique ou l'ambiance sonore ne supporte pas bien l'image et/ou coupes sonores abruptes.",3,"Trame sonore absente, inadéquate ou qui nuit à la compréhension.",2
+"5"
+"Qualité des transitions","Les effets de transitions sont bien placés et ajoutent au montage",25,"Les transitions sont bien placées, mais parfois questionnables (dans leur style) ou un peu dérangeantes",18.75,"Les transitions sont soit mal placées ou mal choisies, ce qui nuit à la fluidité de la vidéo",12.5,"Les transitions sont complètement dérangeante et mal placées, ce qui nuit à la fluidité et à la compréhension de la vidéo",6.25
+"25"
+"Qualité de la coloration","La coloration est d'un niveau professionnel et apporte un style esthétique original à la vidéo.",25,"La coloration est adéquate et donne un style approprié à la vidéo",18.75,"La coloration est inégale à travers les différents plans de la vidéo",12.5,"La coloration est inégale et nuit à la qualité esthétique des plans",6.25
+"25"
+"Qualité du traitement des textes (type et animation)","Les textes sont traités de manière originale, professionnelle et sont cohérents avec l'univers proposé.",10,"Les textes sont adéquats et traités de manière professionnelle",7.5,"Les textes sont passables, mais traités de manière cliché",5,"Le traitement des textes n'est pas soigné et manque de cohérence avec le récit.",2.5
+"10"
+"Présence de tous les éléments au générique","Tous les éléments demandés sont présents dans le générique",5,"La majorité des éléments sont présents dans le générique",4,"Plusieurs éléments sont manquants dans la générique",2.5,"Aucun générique",0
+"5"
+"Bon déroulement du visionnement","La vidéo joue dans Madmapper de manière fluide",5,"La vidéo joue dans Madmapper, mais elle 'bug' à certains moments. Les 'bugs' n'affectent pas le visionnement complet de la vidéo.",4,"La vidéo est importable dans Madmapper, mais ne joue pas au complet.",2.5,"La vidéo n'est pas importable dans Madmapper ou ne joue pas du tout lorsqu'on la fait jouer",0
+"5"
+"Cohérence du récit","Le récit est cohérent et original",5,"Le récit est cohérent dans son ensemble, mais manque d'originalité.",4,"Le récit présente plusieurs incohérences.",3,"Le récit est involontairement complètement incohérent.",2
+"5"
+"Respect des formats","Tous les fichiers remis sont dans les bons formats et/ou codec",5,"La majorité des fichiers remis sont dans les bons formats et/ou codec",4,"Plusieurs fichiers ne sont pas dans les bons formats et/ou codecs",3,"Aucun fichier n'est dans le bon format et/ou codec",2
+"5"
+"Présence de tous les éléments","Tous les éléments sont présents dans le dossier de remise",5,"la majorité des éléments sont présents dans le dossier de remise",4,"Plusieurs éléments sont manquants du dossier de remise",2.5,"Le dossier de remise vide",0
+"5"
+"Respect des consignes (-10)","",,"",,"",,"",
+"0"
+"Qualité de la langue (-10)","",,"",,"",,"",
+"0"
+"Absent à la remise ou travail non remis (-100%)","",,"",,"",,"",
+"0"
+v.11p
